@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --font-display: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --font-mono: "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+  --color-background: #0d141d;
+  --color-secondary: #f0b0ff;
+  --color-on-background: #dce3f0;
+  --color-surface: #0d141d;
+  --color-surface-container: #19202a;
+  --color-surface-container-low: #151c26;
+  --color-surface-container-lowest: #070f18;
+  --color-outline-variant: #45474b;
+  --color-on-surface-variant: #c6c6cb;
+  --color-on-surface: #dce3f0;
+
+  --spacing-section-gap: 80px;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-background font-sans selection:bg-secondary/30 selection:text-secondary;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  .dot-pattern {
+    background-image: radial-gradient(circle, var(--color-outline-variant) 1px, transparent 1px);
+    background-size: 12px 12px;
+  }
+
+  .text-glow {
+    text-shadow: 0 0 10px rgba(240, 176, 255, 0.4);
+  }
+
+  /* Minimal ring + dot (modern UI); falls back to pointer where custom cursors are blocked */
+  .cursor-site {
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28' fill='none'%3E%3Ccircle cx='14' cy='14' r='8' stroke='%23dce3f0' stroke-opacity='0.35' stroke-width='1'/%3E%3Ccircle cx='14' cy='14' r='3' stroke='%23f0b0ff' stroke-width='1.25'/%3E%3Ccircle cx='14' cy='14' r='1' fill='%23f0b0ff'/%3E%3C/svg%3E")
+        14 14,
+      pointer;
+  }
+}
