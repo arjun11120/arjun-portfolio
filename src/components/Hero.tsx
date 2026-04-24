@@ -33,7 +33,7 @@ export const Hero = () => {
           variants={fadeUp}
           className="text-5xl md:text-6xl font-bold leading-tight font-display"
         >
-          Arjun is a{' '}
+          I am a{' '}
           <span className="text-secondary ">software engineer</span> and{' '}
           <span className="text-secondary ">full-stack developer</span>
         </motion.h1>
@@ -41,8 +41,7 @@ export const Hero = () => {
           variants={fadeUp}
           className="text-on-surface-variant text-lg max-w-lg font-sans"
         >
-          He crafts responsive and user-friendly web applications with over 4 years of hands-on
-          experience.
+          I craft responsive and user-friendly web applications with over 4 years of hands-on experience.
         </motion.p>
         <motion.div variants={fadeUp}>
           <motion.button
